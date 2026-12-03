@@ -1,0 +1,4081 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mafia II mod\n"
+"Language: cs\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+#. Where: Launcher: title of a screen.
+#. Limit: 15
+msgid "Main menu"
+msgstr "Hlavní menu"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 13
+msgid "Language"
+msgstr "Jazyk"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Modded Offline"
+msgstr "Upravená hra"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 29
+msgid "Online Multiplayer"
+msgstr "Hra více hráčů"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Options"
+msgstr "Možnosti"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Quit"
+msgstr "Ukončit"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Server Browser"
+msgstr "Seznam serverů"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Join With Code"
+msgstr "Připojit kódem"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 26
+msgid "Start Local Game"
+msgstr "Spustit místní hru"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 18
+msgid "Host Server"
+msgstr "Hostovat server"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Setup"
+msgstr "Nastavení"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Map"
+msgstr "Mapa"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "Game Options"
+msgstr "Možnosti hry"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Loading"
+msgstr "Načítání"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Error"
+msgstr "Chyba"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 21
+msgid "Copy the Game"
+msgstr "Kopírovat hru"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "New Stations"
+msgstr "Nové stanice"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "New Instance"
+msgstr "Nová instance"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Detailed Rules"
+msgstr "Podrobná pravidla"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Play"
+msgstr "Hrát"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Back"
+msgstr "Zpět"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Server Code"
+msgstr "Kód serveru"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Join"
+msgstr "Připojit"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Season"
+msgstr "Roční období"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Weather"
+msgstr "Počasí"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Game Type"
+msgstr "Typ hry"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Start Game"
+msgstr "Spustit hru"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 20
+msgid "Start Server"
+msgstr "Spustit server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Stop Server"
+msgstr "Zastavit server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "Factions"
+msgstr "Frakce"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 36
+msgid "Anyone Can Join Police"
+msgstr "Policii smí hrát každý"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 34
+msgid "Director Mode For All"
+msgstr "Režie pro všechny"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Invite Only"
+msgstr "Pouze na pozvání"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Max Players"
+msgstr "Max. hráčů"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Traffic"
+msgstr "Doprava"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 23
+msgid "Police Traffic"
+msgstr "Policejní doprava"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Name"
+msgstr "Jméno"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Server Name"
+msgstr "Název serveru"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Port"
+msgstr "Port"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Listed"
+msgstr "Veřejný"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Access"
+msgstr "Přístup"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Whitelist"
+msgstr "Povolení hráči"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Bans"
+msgstr "Zákazy"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 24
+msgid "New Invite Code"
+msgstr "Nový zvací kód"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Admins"
+msgstr "Správci"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Police"
+msgstr "Policie"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Directors"
+msgstr "Režiséři"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Character"
+msgstr "Postava"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Phone Control"
+msgstr "Ovládání mobilem"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Start From"
+msgstr "Začít od"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "New Game"
+msgstr "Nová hra"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Continue Save"
+msgstr "Pokračovat"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Remove Mod"
+msgstr "Odebrat mod"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Fresh Account"
+msgstr "Nový účet"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Check For Updates"
+msgstr "Zkontrolovat aktualizace"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Game"
+msgstr "Hra"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Mod"
+msgstr "Mod"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Choose Game"
+msgstr "Vybrat hru"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 23
+msgid "Use Steam Copy"
+msgstr "Použít kopii Steamu"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Use Detected Game"
+msgstr "Použít nalezenou hru"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Browse"
+msgstr "Procházet"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "Continue"
+msgstr "Pokračovat"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Ready"
+msgstr "Připraveno"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Missing"
+msgstr "Chybí"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Refresh"
+msgstr "Obnovit"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Remove"
+msgstr "Odebrat"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Add"
+msgstr "Přidat"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Cancel"
+msgstr "Zrušit"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Retry"
+msgstr "Zkusit znovu"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Make Copy"
+msgstr "Vytvořit kopii"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 47
+msgid "Choose Where to Copy the Game"
+msgstr "Vyberte umístění kopie hry"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Game Patch"
+msgstr "Oprava hry"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Install Patch"
+msgstr "Nainstalovat opravu"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 26
+msgid "Choose Patch ZIP"
+msgstr "Vybrat ZIP opravy"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 31
+msgid "Open Patch Download"
+msgstr "Otevřít stažení opravy"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 26
+msgid "Install In Place"
+msgstr "Instalovat zde"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Admin"
+msgstr "Správce"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Take New Stations"
+msgstr "Převzít nové stanice"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Keep Mine"
+msgstr "Ponechat mé"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 29
+msgid "Start New Instance"
+msgstr "Spustit novou instanci"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "General"
+msgstr "Obecné"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Rules"
+msgstr "Pravidla"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Roles"
+msgstr "Role"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "All"
+msgstr "Vše"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "LAN"
+msgstr "LAN"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Favourites"
+msgstr "Oblíbené"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Recent"
+msgstr "Nedávné"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Code"
+msgstr "Kód"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Players"
+msgstr "Hráči"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "ms"
+msgstr "ms"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "On"
+msgstr "Zapnuto"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Off"
+msgstr "Vypnuto"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Summer"
+msgstr "Léto"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Winter"
+msgstr "Zima"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Default"
+msgstr "Výchozí"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Random"
+msgstr "Náhodně"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Open"
+msgstr "Otevřený"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Invite only"
+msgstr "Jen na pozvání"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Closed"
+msgstr "Uzavřený"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Session"
+msgstr "Relace"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Persistent"
+msgstr "Trvalé"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Purchased"
+msgstr "Zakoupené"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Anywhere"
+msgstr "Kdekoli"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "In world"
+msgstr "Ve světě"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Appointed"
+msgstr "Jmenovaný"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Local"
+msgstr "Místní"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Shared"
+msgstr "Sdílené"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Global"
+msgstr "Globální"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Proximity"
+msgstr "Blízkost"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Channels"
+msgstr "Kanály"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Keep"
+msgstr "Ponechat"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Everyone"
+msgstr "Všichni"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "No one"
+msgstr "Nikdo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "None"
+msgstr "Žádný"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 24
+msgid "Everyone except"
+msgstr "Všichni kromě"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Only"
+msgstr "Pouze"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Clear day"
+msgstr "Jasný den"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Rainy day"
+msgstr "Deštivý den"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Clear night"
+msgstr "Jasná noc"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Snowy day"
+msgstr "Sněhový den"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Winter day"
+msgstr "Zimní den"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Snowy night"
+msgstr "Sněhová noc"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Roleplay"
+msgstr "Hraní rolí"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Gangs"
+msgstr "Gangy"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 20
+msgid "Free for all"
+msgstr "Každý proti všem"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Pistols"
+msgstr "Pistole"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Grenades"
+msgstr "Granáty"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Shotguns"
+msgstr "Brokovnice"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 24
+msgid "Submachine guns"
+msgstr "Samopaly"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Rifles"
+msgstr "Pušky"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 21
+msgid "Heavy weapons"
+msgstr "Těžké zbraně"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Melee"
+msgstr "Boj zblízka"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Thrown"
+msgstr "Vrhací"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Speed Trap"
+msgstr "Měření rychlosti"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Payday"
+msgstr "Výplata"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Escort"
+msgstr "Doprovod"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 26
+msgid "Illicit Shipment"
+msgstr "Pašovaná zásilka"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Subway Race"
+msgstr "Závod metrem"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 14
+msgid "Hot Car"
+msgstr "Horké auto"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Multiplayer"
+msgstr "Více hráčů"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Select"
+msgstr "Vybrat"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Delete"
+msgstr "Smazat"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Space"
+msgstr "Mezera"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Done"
+msgstr "Hotovo"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 15
+msgid "Favourite"
+msgstr "Oblíbený"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 31
+msgid "Checking game files"
+msgstr "Kontrola souborů hry"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 40
+msgid "Waiting for administrator"
+msgstr "Čekání na správce"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 20
+msgid "Copying game"
+msgstr "Kopírování hry"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 26
+msgid "Installing patch"
+msgstr "Instalace opravy"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 23
+msgid "Installing mod"
+msgstr "Instalace modu"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 19
+msgid "Downloading"
+msgstr "Stahování"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 28
+msgid "Contacting server"
+msgstr "Kontaktování serveru"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 16
+msgid "Signing in"
+msgstr "Přihlašování"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 24
+msgid "Starting server"
+msgstr "Spouštění serveru"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 20
+msgid "Opening port"
+msgstr "Otevírání portu"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 24
+msgid "Finding address"
+msgstr "Zjišťování adresy"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 21
+msgid "Starting game"
+msgstr "Spouštění hry"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 18
+msgid "Almost done"
+msgstr "Téměř hotovo"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Game Not Found"
+msgstr "Hra nenalezena"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Not Classic Edition"
+msgstr "Není Classic Edition"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Copy Failed"
+msgstr "Kopírování selhalo"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Game Copy Folder Already Exists"
+msgstr "Složka kopie hry již existuje"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Patch Download Failed"
+msgstr "Stažení opravy selhalo"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Unsupported Patch ZIP"
+msgstr "Nepodporovaný ZIP opravy"
+
+#. Where: Launcher: error title or message.
+#. Limit: 37
+msgid "Could Not Install Patch"
+msgstr "Opravu nelze instalovat"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Could Not Request Administrator"
+msgstr "Nelze požádat správce"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Administrator Request Cancelled"
+msgstr "Žádost správci zrušena"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Files Missing"
+msgstr "Chybí soubory"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Choose A Valid Name"
+msgstr "Vyberte platné jméno"
+
+#. Where: Launcher: error title or message.
+#. Limit: 16
+msgid "Name Taken"
+msgstr "Jméno obsazeno"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "No Response"
+msgstr "Bez odpovědi"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Server Full"
+msgstr "Server je plný"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Wrong Version"
+msgstr "Nesprávná verze"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Server version"
+msgstr "Verze serveru"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "client version"
+msgstr "verze klienta"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Not Invited"
+msgstr "Bez pozvání"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Banned"
+msgstr "Zabanován"
+
+#. Where: Launcher: error title or message.
+#. Limit: 13
+msgid "Bad Code"
+msgstr "Neplatný kód"
+
+#. Where: Launcher: error title or message.
+#. Limit: 15
+msgid "Code Used"
+msgstr "Kód již použit"
+
+#. Where: Launcher: error title or message.
+#. Limit: 20
+msgid "Game Running"
+msgstr "Hra běží"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Server Running"
+msgstr "Server běží"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Port In Use"
+msgstr "Port je obsazen"
+
+#. Where: Launcher: error title or message.
+#. Limit: 15
+msgid "Cancelled"
+msgstr "Zrušeno"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Copy The Game First"
+msgstr "Nejdřív zkopírujte hru"
+
+#. Where: Launcher: error title or message.
+#. Limit: 94
+msgid "Steam version detected - needs patch to work (patched \"pc/\" folder)"
+msgstr "Verze Steam vyžaduje opravu (upravená složka \"pc/\")"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Not Enough Disk Space"
+msgstr "Nedostatek místa na disku"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Repair"
+msgstr "Opravit"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Confirm"
+msgstr "Potvrdit"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Failed"
+msgstr "Selhalo"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Stop server"
+msgstr "Zastavit server"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Invalid value"
+msgstr "Neplatná hodnota"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Save failed"
+msgstr "Uložení selhalo"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Unavailable"
+msgstr "Nedostupné"
+
+#. Where: Launcher: error title or message.
+#. Limit: 32
+msgid "Identity unavailable"
+msgstr "Identita nedostupná"
+
+#. Where: Launcher: error title or message.
+#. Limit: 32
+msgid "Settings unavailable"
+msgstr "Nastavení nedostupné"
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 63
+msgid "Make a copy to install the Steam patch."
+msgstr "Pro instalaci opravy Steamu vytvořte kopii."
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 68
+msgid "Steam Classic needs the multiplayer patch."
+msgstr "Steam Classic potřebuje opravu pro více hráčů."
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 180
+msgid "This release has new Dipton Free and St. Anthony's stations. Take replaces only those two. Your other stations stay as they are."
+msgstr "Tato verze přidává stanice Dipton Free a St. Anthony's. Převzetí nahradí pouze tyto dvě. Ostatní stanice zůstanou beze změny."
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Economy"
+msgstr "Ekonomika"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 24
+msgid "Death and spawn"
+msgstr "Smrt a zrození"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Events"
+msgstr "Události"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 21
+msgid "Communication"
+msgstr "Komunikace"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 13
+msgid "Services"
+msgstr "Služby"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Server"
+msgstr "Server"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "World"
+msgstr "Svět"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Owner"
+msgstr "Vlastník"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Jobs"
+msgstr "Práce"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Travel"
+msgstr "Cestování"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Death"
+msgstr "Smrt"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Master List"
+msgstr "Hlavní seznam"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Join Timeout"
+msgstr "Limit připojení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Game Day Length"
+msgstr "Délka dne"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Money"
+msgstr "Ponechat peníze"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Cars"
+msgstr "Ponechat auta"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Keep Weapons"
+msgstr "Ponechat zbraně"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 34
+msgid "Weapons Kept On Death"
+msgstr "Zbraně po smrti"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Wipe On Death"
+msgstr "Smazat po smrti"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Wipe On Leave"
+msgstr "Smazat při odchodu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Items"
+msgstr "Ponechat věci"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Start Money"
+msgstr "Počáteční peníze"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Spawn Money"
+msgstr "Peníze při zrození"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Chat Burst"
+msgstr "Záplava chatu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Chat Window"
+msgstr "Okno chatu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Local Chat Range"
+msgstr "Dosah místního chatu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Max Wanted Level"
+msgstr "Max. hledanost"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Wanted Decay"
+msgstr "Pokles hledanosti"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Arrest Range"
+msgstr "Dosah zatčení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Arrest Fine"
+msgstr "Pokuta za zatčení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Arrest Reward"
+msgstr "Odměna za zatčení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Jail"
+msgstr "Vězení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Who Can Set Home"
+msgstr "Kdo smí nastavit domov"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Home Cooldown"
+msgstr "Prodleva domova"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Garage Range"
+msgstr "Dosah garáže"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Garage Size"
+msgstr "Velikost garáže"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 36
+msgid "Game Income Per Minute"
+msgstr "Příjem za minutu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Who Can Buy"
+msgstr "Kdo smí koupit"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Competition Length"
+msgstr "Délka soutěže"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Competition Reward"
+msgstr "Odměna za soutěž"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Kill Points"
+msgstr "Body za zabití"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Offence Points"
+msgstr "Body za přestupek"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Same Pair Cooldown"
+msgstr "Prodleva stejné dvojice"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 28
+msgid "Crimes Per Player"
+msgstr "Zločiny na hráče"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 22
+msgid "Spawn Grace"
+msgstr "Ochrana po zrození"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Invite Time"
+msgstr "Doba pozvání"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Minutes Per Rank"
+msgstr "Minuty na hodnost"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Combat Hits"
+msgstr "Zásahy v boji"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Ambient Life"
+msgstr "Život okolí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Ambient Link Range"
+msgstr "Dosah propojení okolí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Pedestrians"
+msgstr "Chodci"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Cars"
+msgstr "Auta"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Pause Protection"
+msgstr "Ochrana při pauze"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 15
+msgid "Max Pause"
+msgstr "Max. pauza"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Pause Cooldown"
+msgstr "Prodleva pauzy"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Service Points"
+msgstr "Místa služeb"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Owners Expire"
+msgstr "Vypršení vlastníků"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Repair Price"
+msgstr "Cena opravy"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Clean Price"
+msgstr "Cena čištění"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Recover Fee"
+msgstr "Poplatek za obnovu"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "World Events"
+msgstr "Události světa"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Event Types"
+msgstr "Typy událostí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Event Interval"
+msgstr "Interval událostí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Event Length"
+msgstr "Délka události"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Player Markers"
+msgstr "Značky hráčů"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Homes"
+msgstr "Osobní domy"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 31
+msgid "Personal Apartments"
+msgstr "Osobní byty"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Personal Buildings"
+msgstr "Osobní budovy"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Personal Hotels"
+msgstr "Osobní hotely"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Personal Garages"
+msgstr "Osobní garáže"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Shops"
+msgstr "Osobní obchody"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Banks"
+msgstr "Osobní banky"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Homes"
+msgstr "Domy frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Faction Apartments"
+msgstr "Byty frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 28
+msgid "Faction Buildings"
+msgstr "Budovy frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Faction Hotels"
+msgstr "Hotely frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Faction Garages"
+msgstr "Garáže frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Shops"
+msgstr "Obchody frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Banks"
+msgstr "Banky frakcí"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Joins"
+msgstr "Připojení"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 15
+msgid "Equipment"
+msgstr "Výbava"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Equipment On Death"
+msgstr "Výbava po smrti"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Chat"
+msgstr "Chat"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Voice"
+msgstr "Hlas"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Home"
+msgstr "Domov"
+
+#. Where: Launcher: progress line while game files convert.
+#. Limit: 60
+msgid "Converting game files (takes 5-10 mins)"
+msgstr "Převod souborů hry (5–10 min)"
+
+#. Where: Launcher: Options row; turns on English for the mod's own words.
+#. Limit: 40
+msgid "Always use English mod text"
+msgstr "Vždy anglický text modu"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 62
+msgid "go off duty to change your look"
+msgstr "Nejprve ukončete službu, pak změňte vzhled"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 110
+msgid "appearance refused: model outside safe player catalogue"
+msgstr "vzhled odmítnut: model není v bezpečném seznamu hráčů"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Journey complete"
+msgstr "Cesta dokončena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Stop served"
+msgstr "Zastávka obsloužena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Seized"
+msgstr "Zabaveno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Delivered"
+msgstr "Doručeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nobody"
+msgstr "Nikdo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Joined"
+msgstr "Připojeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Insufficient funds"
+msgstr "Nedostatek peněz"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wages"
+msgstr "Mzda"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wages paid"
+msgstr "Mzda vyplacena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Leader elected"
+msgstr "Zvolen vůdce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Promoted"
+msgstr "Povýšeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "In garage now"
+msgstr "Nyní v garáži"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 62
+msgid "No other online faction members"
+msgstr "Žádní další členové frakce online"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 56
+msgid "police: Assignment cancelled"
+msgstr "policie: Úkol zrušen"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "police: Everyone aboard"
+msgstr "policie: Všichni nastoupili"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "police: Patrol paid"
+msgstr "policie: Hlídka zaplacena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "police: Suspect delivered"
+msgstr "policie: Podezřelý předán"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Access changed"
+msgstr "Přístup změněn"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No options available"
+msgstr "Žádné možnosti"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 44
+msgid "Drive a car to sell it"
+msgstr "Přijeďte autem k prodeji"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 52
+msgid "No eligible faction buyers"
+msgstr "Žádní vhodní kupci frakce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Protection agreed"
+msgstr "Ochrana dohodnuta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Protection weakened"
+msgstr "Ochrana oslabena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 54
+msgid "Medical attention requested"
+msgstr "Vyžádána lékařská pomoc"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Revived"
+msgstr "Oživeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nothing"
+msgstr "Nic"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Locked"
+msgstr "Zamčeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: Destination changed"
+msgstr "taxi: Cíl změněn"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: No driver available"
+msgstr "taxi: Žádný řidič"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: Destination reached"
+msgstr "taxi: Cíl dosažen"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "End current shift"
+msgstr "Ukončete směnu"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Report for work"
+msgstr "Nastupte do práce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No work available"
+msgstr "Žádná práce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Meeting arranged"
+msgstr "Schůzka domluvena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Job failed"
+msgstr "Úkol selhal"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Job done"
+msgstr "Úkol splněn"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Get to the bank"
+msgstr "Jeďte do banky"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Round done"
+msgstr "Kolo dokončeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Shift started"
+msgstr "Směna zahájena"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Game Menu"
+msgstr "Herní nabídka"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Inventory"
+msgstr "Inventář"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Player"
+msgstr "Hráč"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Car"
+msgstr "Auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Property"
+msgstr "Nemovitost"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Faction"
+msgstr "Frakce"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Online"
+msgstr "Online"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Director"
+msgstr "Režisér"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Tools"
+msgstr "Nástroje"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Walk"
+msgstr "Chůze"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Outfit"
+msgstr "Oblečení"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Camera"
+msgstr "Kamera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Weapons"
+msgstr "Zbraně"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 4
+msgid "NPCs"
+msgstr "NPCs"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Takes"
+msgstr "Záběry"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Server owner"
+msgstr "Vlastník serveru"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "City editor"
+msgstr "Editor města"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Notes"
+msgstr "Poznámky"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Console"
+msgstr "Konzole"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Work"
+msgstr "Práce"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Taxi"
+msgstr "Taxi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Shop"
+msgstr "Obchod"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 6
+msgid "Garage"
+msgstr "Garáž"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Care"
+msgstr "Údržba"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Buy"
+msgstr "Koupit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Offline mod"
+msgstr "Offline mod"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Free roam"
+msgstr "Volná jízda"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Clear"
+msgstr "Vymazat"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Spawn"
+msgstr "Vytvořit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Follow"
+msgstr "Následovat"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Stop"
+msgstr "Zastavit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Move"
+msgstr "Přesunout"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Set name"
+msgstr "Nastavit jméno"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "First person"
+msgstr "První osoba"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Free cam"
+msgstr "Volná kamera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Stand up"
+msgstr "Vstát"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Random outfit"
+msgstr "Náhodný oděv"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Service"
+msgstr "Servis"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Clean"
+msgstr "Vyčistit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Paint"
+msgstr "Lakovat"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Give money"
+msgstr "Dát peníze"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Drop weapon"
+msgstr "Odhodit zbraň"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Drop money"
+msgstr "Odhodit peníze"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Call taxi"
+msgstr "Zavolat taxi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Destination"
+msgstr "Cíl"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 5
+msgid "Go"
+msgstr "Jet"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 6
+msgid "List"
+msgstr "Seznam"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Store car"
+msgstr "Uložit auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Recover car"
+msgstr "Vyzvednout auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Send"
+msgstr "Odeslat"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Free camera"
+msgstr "Volná kamera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Back to player"
+msgstr "Zpět k hráči"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Save"
+msgstr "Uložit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Load"
+msgstr "Načíst"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Connect"
+msgstr "Připojit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Disconnect"
+msgstr "Odpojit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 23
+msgid "Hide my name"
+msgstr "Skrýt mé jméno"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 23
+msgid "Hide player names"
+msgstr "Skrýt jména hráčů"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Voice on"
+msgstr "Zapnout hlas"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Voice off"
+msgstr "Vypnout hlas"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Mute"
+msgstr "Ztlumit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Unmute"
+msgstr "Zapnout zvuk"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 19
+msgid "Join Police"
+msgstr "Přidat se k policii"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Start duty"
+msgstr "Začít službu"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "End duty"
+msgstr "Ukončit službu"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Start shift"
+msgstr "Začít směnu"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "End shift"
+msgstr "Ukončit směnu"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Go to player"
+msgstr "Jet k hráči"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Cancel job"
+msgstr "Zrušit práci"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 21
+msgid "Territory map"
+msgstr "Mapa území"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Ledger"
+msgstr "Účetní kniha"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 20
+msgid "Vote for leader"
+msgstr "Hlasovat o vůdci"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Leave"
+msgstr "Odejít"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Enable"
+msgstr "Povolit"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Disable"
+msgstr "Zakázat"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Apply"
+msgstr "Použít"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Run"
+msgstr "Spustit"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Actions"
+msgstr "Akce"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Get off bus"
+msgstr "Vystoupit"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Change seat"
+msgstr "Změnit sedadlo"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Board bus"
+msgstr "Nastoupit"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Pick up"
+msgstr "Zvednout"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Revive"
+msgstr "Oživit"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Uncuff"
+msgstr "Sundat pouta"
+
+#. Where: Launcher: confirm page title after Find Game; downloads the language game files.
+#. Limit: 40
+msgid "Add Language Files"
+msgstr "Přidat jazykové soubory"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear aim hint"
+msgstr "Skrýt nápovědu míření"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Now: %s%s"
+msgstr "Nyní: %s%s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Sky: %s"
+msgstr "Obloha: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Actor"
+msgstr "Herec"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Look"
+msgstr "Dívat se"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Vito"
+msgstr "Vito"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Follow (run)"
+msgstr "Následovat (běh)"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bodyguard"
+msgstr "Bodyguard"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Despawn"
+msgstr "Odstranit"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Despawn all"
+msgstr "Odstranit vše"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Get in my car"
+msgstr "Nastup do mého auta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Get out"
+msgstr "Vystoupit"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Item"
+msgstr "Předmět"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Give weapon"
+msgstr "Dát zbraň"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "More"
+msgstr "Více"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place prop"
+msgstr "Umístit objekt"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Guard"
+msgstr "Hlídat"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Animate"
+msgstr "Animovat"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set walk"
+msgstr "Nastavit chůzi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Default only"
+msgstr "Jen výchozí"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Nickname"
+msgstr "Přezdívka"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "FPS gun model"
+msgstr "Model zbraně FPS"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Hat"
+msgstr "Klobouk"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar on"
+msgstr "Radar zapnut"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar off"
+msgstr "Radar vypnut"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Wear"
+msgstr "Obléct"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Sell ($50)"
+msgstr "Prodat ($50)"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "$%lld   Wanted %d"
+msgstr "$%lld   Hledaný %d"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Amount   $%d"
+msgstr "Částka   $%d"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Use"
+msgstr "Použít"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Subway"
+msgstr "Metro"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Cancel trip"
+msgstr "Zrušit jízdu"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Coordinates"
+msgstr "Souřadnice"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set"
+msgstr "Nastavit"
+
+#. Where: Panel: text on a page.
+#. Limit: 54
+msgid "Not allowed on this server."
+msgstr "Na tomto serveru není povoleno."
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Exit markers"
+msgstr "Značky výstupu"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Property: %s"
+msgstr "Nemovitost: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set here"
+msgstr "Nastavit zde"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Needs a server."
+msgstr "Potřebuje server."
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Remove my cars"
+msgstr "Odebrat moje auta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Take out"
+msgstr "Vytáhnout"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Wanted players"
+msgstr "Hledaní hráči"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Arrest"
+msgstr "Zatknout"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Keys"
+msgstr "Klíče"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bookmarks"
+msgstr "Záložky"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Take"
+msgstr "Vzít"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "NPC"
+msgstr "NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Record me"
+msgstr "Nahrát mě"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Record NPC"
+msgstr "Nahrát NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Play on NPC"
+msgstr "Přehrát na NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Scenes"
+msgstr "Scény"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "State: %s %s"
+msgstr "Stav: %s %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Deafen"
+msgstr "Ztlumit vše"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Undeafen"
+msgstr "Zapnout zvuk"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Microphone"
+msgstr "Mikrofon"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Screenshot"
+msgstr "Snímek obrazovky"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Phone"
+msgstr "Telefon"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Off: %s"
+msgstr "Vypnuto: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "PIN %s"
+msgstr "PIN %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "No Wi-Fi address"
+msgstr "Žádná adresa Wi-Fi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Invulnerable"
+msgstr "Nesmrtelný"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Money"
+msgstr "Peníze"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Teleport"
+msgstr "Teleport"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kill me"
+msgstr "Zabij mě"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear wanted"
+msgstr "Zrušit pátrání"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Go to"
+msgstr "Jít k"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bring"
+msgstr "Přivést"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kill"
+msgstr "Zabít"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kick"
+msgstr "Vyhodit"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Taken"
+msgstr "Obsazeno"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Accept"
+msgstr "Přijmout"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Dispatcher"
+msgstr "Dispečer"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Faction: %s"
+msgstr "Frakce: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Warrant"
+msgstr "Zatykač"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Reason"
+msgstr "Důvod"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Issue"
+msgstr "Vydat"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Withdraw"
+msgstr "Vybrat"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "New property"
+msgstr "Nová nemovitost"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Move to player"
+msgstr "Přesunout k hráči"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Move to camera"
+msgstr "Přesunout ke kameře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Interior"
+msgstr "Interiér"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Parent"
+msgstr "Nadřazený"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set entrance"
+msgstr "Nastavit vchod"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set arrival"
+msgstr "Nastavit příjezd"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Remove arrival"
+msgstr "Odebrat příjezd"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set exit"
+msgstr "Nastavit východ"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Interior weather"
+msgstr "Počasí v interiéru"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Doors"
+msgstr "Dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Door"
+msgstr "Dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Enable door"
+msgstr "Zapnout dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Disable door"
+msgstr "Vypnout dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Assign door"
+msgstr "Přiřadit dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear assigned doors"
+msgstr "Zrušit přiřazené dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place inside door"
+msgstr "Umístit vnitřní dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place outside door"
+msgstr "Umístit vnější dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Link doors"
+msgstr "Propojit dveře"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Teleports"
+msgstr "Teleporty"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place teleport point"
+msgstr "Umístit bod teleportu"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Link teleport"
+msgstr "Propojit teleport"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Markers"
+msgstr "Značky"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Discard and Refresh"
+msgstr "Zahodit a obnovit"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Visit interior"
+msgstr "Navštívit interiér"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Leave interior"
+msgstr "Opustit interiér"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Reload"
+msgstr "Načíst znovu"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Local changes"
+msgstr "Místní změny"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Saved"
+msgstr "Uloženo"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Create invitation"
+msgstr "Vytvořit pozvánku"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Revoke invitation"
+msgstr "Zrušit pozvánku"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Leather jacket"
+msgstr "Kožená bunda"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Shirt"
+msgstr "Košile"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Casual suit"
+msgstr "Volný oblek"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Tailored suit"
+msgstr "Oblek na míru"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 48
+msgid "Casual suit and raincoat"
+msgstr "Volný oblek a plášť"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 52
+msgid "Tailored suit and overcoat"
+msgstr "Oblek na míru a kabát"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Already in game"
+msgstr "Již ve hře"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Create squad"
+msgstr "Vytvořit četu"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Extraction"
+msgstr "Evakuace"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Join squad"
+msgstr "Přidat se k četě"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Name invalid"
+msgstr "Neplatné jméno"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "No response"
+msgstr "Bez odezvy"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "No such squad"
+msgstr "Četa neexistuje"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not enough money"
+msgstr "Málo peněz"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Prefer"
+msgstr "Upřednostnit"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Respawn point bought"
+msgstr "Bod oživení koupen"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad"
+msgstr "Četa"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad closed"
+msgstr "Četa je uzavřená"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad code"
+msgstr "Kód čety"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad full"
+msgstr "Četa je plná"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad name"
+msgstr "Název čety"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Team up"
+msgstr "Spojit se"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Voice activation"
+msgstr "Aktivace hlasem"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Solo"
+msgstr "Sólo"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Not ready"
+msgstr "Nepřipraven"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Leave squad"
+msgstr "Opustit četu"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 100
+msgid "Add Radio Free Dipton and St Anthonys (5 stations)"
+msgstr "Přidat Radio Free Dipton a St Anthonys (5 stanic)"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 64
+msgid "Original radio only (3 stations)"
+msgstr "Jen původní rádio (3 stanice)"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Join in game"
+msgstr "Připojit ve hře"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "In game"
+msgstr "Ve hře"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Waiting"
+msgstr "Čeká"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 182
+msgid "This release has new Dipton Free and St. Anthony's stations. Take replaces only those two. "
+msgstr "Tato verze má nové stanice Dipton Free a St. Anthony's. Převzetí nahradí jen tyto dvě. "
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 74
+msgid "Your other stations stay as they are."
+msgstr "Ostatní stanice zůstanou beze změny."
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Revive (hold)"
+msgstr "Oživit (držet)"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Private"
+msgstr "Soukromé"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Radio"
+msgstr "Vysílačka"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Nearby"
+msgstr "Okolí"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Empire Bay Transit"
+msgstr "Empire Bay MHD"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Bus shift started"
+msgstr "Směna autobusu začala"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Smuggling run"
+msgstr "Pašerácká jízda"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Invite"
+msgstr "Pozvat"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Pay wages"
+msgstr "Vyplatit mzdy"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Decline"
+msgstr "Odmítnout"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Factions disabled"
+msgstr "Frakce vypnuty"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Join a faction"
+msgstr "Přidat se k frakci"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 42
+msgid "Faction has no leader"
+msgstr "Frakce nemá vůdce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Vote recorded"
+msgstr "Hlas zaznamenán"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Search"
+msgstr "Prohledat"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Respawn point"
+msgstr "Bod oživení"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Revive teammate"
+msgstr "Oživit spoluhráče"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept join request"
+msgstr "Přijmout žádost"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept squad invite"
+msgstr "Přijmout pozvánku"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 42
+msgid "Invite nearby players"
+msgstr "Pozvat hráče poblíž"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 56
+msgid "Request to join nearby squad"
+msgstr "Požádat o vstup do čety"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Fight solo"
+msgstr "Bojovat sám"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Become enemy"
+msgstr "Stát se nepřítelem"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "End job"
+msgstr "Ukončit práci"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Request work"
+msgstr "Požádat o práci"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Work dispatcher"
+msgstr "Dispečer práce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Empty"
+msgstr "Prázdné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 44
+msgid "Go to the marked place"
+msgstr "Jdi na označené místo"
+
+#. Where: Server: a server line in chat.
+#. Limit: 40
+msgid "%s escaped"
+msgstr "%s unikli"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ranks"
+msgstr "Hodnosti"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Buy car"
+msgstr "Koupit auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot drop now"
+msgstr "Teď nelze odhodit"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Already collected"
+msgstr "Už sebráno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Too far away"
+msgstr "Příliš daleko"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot carry more"
+msgstr "Víc neuneseš"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Already carrying it"
+msgstr "Už to neseš"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid amount"
+msgstr "Neplatná částka"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No weapon held"
+msgstr "Žádná zbraň v ruce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Sold"
+msgstr "Prodáno"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Personal Defence"
+msgstr "Osobní obrana"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enforcer"
+msgstr "Vymahač"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Hitman"
+msgstr "Nájemný vrah"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Police desk"
+msgstr "Policejní přepážka"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Clean car"
+msgstr "Umýt auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Recover distant car"
+msgstr "Přivézt vzdálené auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Patrol assignment"
+msgstr "Hlídkový úkol"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cancel assignment"
+msgstr "Zrušit úkol"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Female outfits"
+msgstr "Ženské oblečení"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Male outfits"
+msgstr "Mužské oblečení"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Previous"
+msgstr "Předchozí"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Next"
+msgstr "Další"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Joe"
+msgstr "Joe"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Henry"
+msgstr "Henry"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Donate to church"
+msgstr "Darovat kostelu"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Pray"
+msgstr "Pomodlit se"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Shutters"
+msgstr "Rolety"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Race"
+msgstr "Rasa"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Clothes"
+msgstr "Oblečení"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Choose a member"
+msgstr "Vyber člena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Server owner only"
+msgstr "Jen vlastník serveru"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid request"
+msgstr "Neplatná žádost"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Reload required"
+msgstr "Nutné znovu načíst"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid weather"
+msgstr "Neplatné počasí"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not found"
+msgstr "Nenalezeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid player"
+msgstr "Neplatný hráč"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Restrain"
+msgstr "Zadržet"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cuff"
+msgstr "Spoutat"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Walk with me"
+msgstr "Pojď se mnou"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Stop here"
+msgstr "Zastav tady"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Put in the car"
+msgstr "Posadit do auta"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Take out of the car"
+msgstr "Vytáhnout z auta"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Release"
+msgstr "Propustit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Interrogate"
+msgstr "Vyslechnout"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 48
+msgid "chat: an admin muted you"
+msgstr "chat: admin tě umlčel"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "chat: Wait"
+msgstr "chat: Počkej"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "chat: Unavailable"
+msgstr "chat: Nedostupné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Go off duty first"
+msgstr "Nejdřív ukonči službu"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid name"
+msgstr "Neplatné jméno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Name taken"
+msgstr "Jméno je obsazené"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Name changed"
+msgstr "Jméno změněno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Home disabled"
+msgstr "Domov vypnut"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 60
+msgid "You already have a spawned car"
+msgstr "Už máš přivolané auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Garage car"
+msgstr "Auto z garáže"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid payment"
+msgstr "Neplatná platba"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "You are not cuffed"
+msgstr "Nejsi spoutaný"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Held by admin"
+msgstr "Drženo adminem"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not yet"
+msgstr "Ještě ne"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Player not cuffed"
+msgstr "Hráč není spoutaný"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot uncuff now"
+msgstr "Teď nelze odpoutat"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol ended"
+msgstr "Hlídka skončila"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Suspect out of reach"
+msgstr "Podezřelý mimo dosah"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Suspect secured"
+msgstr "Podezřelý zajištěn"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid action"
+msgstr "Neplatná akce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol active"
+msgstr "Hlídka aktivní"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol started"
+msgstr "Hlídka začala"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Physical garage"
+msgstr "Skutečná garáž"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Personal garage"
+msgstr "Osobní garáž"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Spawn squad"
+msgstr "Vyslat četu"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Upgrade engine"
+msgstr "Vylepšit motor"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Sell car"
+msgstr "Prodat auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Exit"
+msgstr "Odejít"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter room"
+msgstr "Vstoupit do pokoje"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Deposit"
+msgstr "Vložit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Fund treasury"
+msgstr "Přispět do pokladny"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter"
+msgstr "Vstoupit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Treasury bid"
+msgstr "Nabídka z pokladny"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter building"
+msgstr "Vstoupit do budovy"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Hire room"
+msgstr "Pronajmout pokoj"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Rooms"
+msgstr "Pokoje"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Set spawn point"
+msgstr "Nastavit místo zrodu"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Store"
+msgstr "Uložit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Guests"
+msgstr "Hosté"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Discounts"
+msgstr "Slevy"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Discount users"
+msgstr "Uživatelé slevy"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Offer property"
+msgstr "Nabídnout nemovitost"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Withdrawal fee"
+msgstr "Poplatek za výběr"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Barber"
+msgstr "Holič"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Wardrobe"
+msgstr "Šatník"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Buyer"
+msgstr "Kupec"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Price"
+msgstr "Cena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Leave the car first"
+msgstr "Nejdřív vystup z auta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Property closed"
+msgstr "Nemovitost zavřená"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No access"
+msgstr "Bez přístupu"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid city data"
+msgstr "Neplatná data města"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Refresh city data"
+msgstr "Obnovit data města"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 60
+msgid "Applied; host file not written"
+msgstr "Použito; soubor hostitele nezapsán"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Applied"
+msgstr "Použito"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Too much city data"
+msgstr "Příliš mnoho dat města"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid door"
+msgstr "Neplatné dveře"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No door access"
+msgstr "Bez přístupu ke dveřím"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Door unavailable"
+msgstr "Dveře nedostupné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Door updated"
+msgstr "Dveře upraveny"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot travel now"
+msgstr "Teď nelze cestovat"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "Account already connected"
+msgstr "Účet je už připojen"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot rest here"
+msgstr "Tady nelze odpočívat"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Health already full"
+msgstr "Zdraví je plné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Put weapon away"
+msgstr "Schovej zbraň"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Resting"
+msgstr "Odpočíváš"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wardrobe unavailable"
+msgstr "Šatník nedostupný"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No building entrance"
+msgstr "Žádný vchod do budovy"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Garage unavailable"
+msgstr "Garáž nedostupná"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car unavailable"
+msgstr "Auto nedostupné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not your property"
+msgstr "Není tvoje nemovitost"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot set spawn now"
+msgstr "Teď nelze nastavit zrod"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Spawn point set"
+msgstr "Místo zrodu nastaveno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 42
+msgid "Cannot store car here"
+msgstr "Tady nelze uložit auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Drive your own car"
+msgstr "Řiď vlastní auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car has passengers"
+msgstr "V autě jsou cestující"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car in use"
+msgstr "Auto se používá"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Account unavailable"
+msgstr "Účet nedostupný"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Choice expired"
+msgstr "Volba vypršela"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot do that now"
+msgstr "Teď to nejde"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Buying disabled"
+msgstr "Nákup vypnut"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot hire here"
+msgstr "Tady nelze pronajmout"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Room hired"
+msgstr "Pokoj pronajat"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Unknown faction"
+msgstr "Neznámá frakce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot sell car now"
+msgstr "Teď nelze prodat auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Out of reach"
+msgstr "Mimo dosah"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "Not your faction garage"
+msgstr "Není garáž tvé frakce"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Drive the car"
+msgstr "Řiď auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Gangs only"
+msgstr "Jen gangy"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No eligible garage"
+msgstr "Žádná vhodná garáž"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wallet full"
+msgstr "Peněženka je plná"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car sold"
+msgstr "Auto prodáno"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 50
+msgid "Request medical attention"
+msgstr "Přivolat lékařskou pomoc"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Respawn"
+msgstr "Znovu se objevit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ride bus"
+msgstr "Jet autobusem"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Invite to faction"
+msgstr "Pozvat do frakce"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept invite"
+msgstr "Přijmout pozvánku"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Refuse invite"
+msgstr "Odmítnout pozvánku"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ban"
+msgstr "Zabanovat"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Medical attention"
+msgstr "Lékařská pomoc"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Leave Police"
+msgstr "Opustit policii"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Meeting Room"
+msgstr "Zasedačka"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cells"
+msgstr "Cely"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Interrogation Room"
+msgstr "Výslechová místnost"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Prison"
+msgstr "Vězení"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter police station"
+msgstr "Vstoupit na stanici"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 54
+msgid "Send cuffed players to jail"
+msgstr "Poslat spoutané do vězení"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 52
+msgid "Interrogate cuffed players"
+msgstr "Vyslechnout spoutané"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cell"
+msgstr "Buňka"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept ride"
+msgstr "Přijmout jízdu"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Taxi destination"
+msgstr "Cíl taxi"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Busy"
+msgstr "Obsazeno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Taxi unavailable"
+msgstr "Taxi nedostupné"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride pending"
+msgstr "Jízda čeká"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "On duty"
+msgstr "Ve službě"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid destination"
+msgstr "Neplatný cíl"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride unavailable"
+msgstr "Jízda nedostupná"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "Destination unavailable"
+msgstr "Cíl nedostupný"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride requested"
+msgstr "Jízda objednána"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride ending"
+msgstr "Jízda končí"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Destination set"
+msgstr "Cíl nastaven"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Fare diverted"
+msgstr "Jízda změněna"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "NPC fare paid"
+msgstr "NPC jízdné zaplaceno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Fare cancelled"
+msgstr "Jízda zrušena"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Empire Bay Cab Co."
+msgstr "Empire Bay Cab Co."
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 46
+msgid "Empire Bay Milk Company"
+msgstr "Mlékárna Empire Bay"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Arrange meeting"
+msgstr "Domluvit schůzku"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Milk round"
+msgstr "Rozvoz mléka"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Cigarette"
+msgstr "Cigareta"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Beer"
+msgstr "Pivo"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Whiskey"
+msgstr "Whisky"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Coffee"
+msgstr "Káva"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Tea"
+msgstr "Čaj"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Newspaper"
+msgstr "Noviny"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Scratchcard"
+msgstr "Stírací los"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Bandage"
+msgstr "Obvaz"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Pack of cigarettes"
+msgstr "Krabička cigaret"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Molotov cocktails"
+msgstr "Molotovovy koktejly"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "M1 Garand"
+msgstr "M1 Garand"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "MP40"
+msgstr "MP40"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Kar98k"
+msgstr "Kar98k"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Colt 1911"
+msgstr "Colt 1911"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Revolver"
+msgstr "Revolver"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Magnum"
+msgstr "Magnum"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shotgun"
+msgstr "Brokovnice"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Thompson"
+msgstr "Thompson"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Pistol ammo"
+msgstr "Náboje do pistole"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Thompson ammo"
+msgstr "Náboje do Thompsonu"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Suit"
+msgstr "Oblek"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shubert Frigate"
+msgstr "Shubert Frigate"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith 200"
+msgstr "Smith 200"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Ascot Bailey"
+msgstr "Ascot Bailey"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Berkley Kingfisher"
+msgstr "Berkley Kingfisher"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Houston Wasp"
+msgstr "Houston Wasp"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Quicksilver Windsor"
+msgstr "Quicksilver Windsor"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith Stingray"
+msgstr "Smith Stingray"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith Wagon"
+msgstr "Smith Wagon"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Potomac Indian"
+msgstr "Potomac Indian"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shubert Beverly"
+msgstr "Shubert Beverly"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Walker Rocket"
+msgstr "Walker Rocket"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Casual clothes"
+msgstr "Běžné oblečení"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Squad invite"
+msgstr "Pozvánka do čety"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invite sent"
+msgstr "Pozvánka odeslána"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nobody near"
+msgstr "Nikdo poblíž"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Join request"
+msgstr "Žádost o vstup"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Request sent"
+msgstr "Žádost odeslána"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Escape"
+msgstr "Útěk"
+
+#. Where: Launcher: a game type.
+#. Limit: 40
+msgid "Gang War"
+msgstr "Válka gangů"
+
+#. Where: Launcher: a game type.
+#. Limit: 40
+msgid "Cops vs Robbers"
+msgstr "Policajti a lupiči"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Factions In Play"
+msgstr "Frakce ve hře"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Respawn Point Price"
+msgstr "Cena bodu oživení"
+
+#. Where: Launcher: a server option.
+#. Limit: 42
+msgid "Revive Teammate Price"
+msgstr "Cena oživení spoluhráče"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Work Pay"
+msgstr "Výplata za práci"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Escape Time"
+msgstr "Doba útěku"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Solo Prison Time"
+msgstr "Doba ve vězení o samotě"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Loot Refill Time"
+msgstr "Doba doplnění kořisti"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Guard Return Time"
+msgstr "Doba návratu stráže"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Enemy Rounds"
+msgstr "Náboje nepřítele"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Respawn available"
+msgstr "Lze se znovu objevit"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Start solo"
+msgstr "Začít sám"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Prison Wait Time"
+msgstr "Doba čekání ve vězení"
+
+#. Where: Server: a notice at the prison exit.
+#. Limit: 40
+msgid "Wait %s secs..."
+msgstr "Počkej %s sekund..."
+
+#. Where: Server: a banner and a server line in chat.
+#. Limit: 40
+msgid "Escaping in %s secs"
+msgstr "Útěk za %s sekund"
+
+#. Where: Game: a line in a server menu.
+#. Limit: 40
+msgid "Squads still alive: %s"
+msgstr "Živé čety: %s"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cash"
+msgstr "Hotovost"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Stash"
+msgstr "Skrýš"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Convoys"
+msgstr "Konvoje"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar"
+msgstr "Radar"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Third person"
+msgstr "Třetí osoba"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Toggle freecam"
+msgstr "Volná kamera"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Light"
+msgstr "Zapálit"

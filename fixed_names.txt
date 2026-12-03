@@ -1,0 +1,10 @@
+# Proper nouns and place names. A translation keeps each one exactly as written
+# when the English entry contains it (AGENTS: DECISIONS.md 2026-11-09).
+Dipton
+Empire Bay
+St. Anthony's
+Mafia II
+Classic Edition
+Steam
+PC
+Empirebayguessr

@@ -1,0 +1,4081 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Mafia II mod\n"
+"Language: it\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+
+
+#. Where: Launcher: title of a screen.
+#. Limit: 15
+msgid "Main menu"
+msgstr "Menu principale"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 13
+msgid "Language"
+msgstr "Lingua"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Modded Offline"
+msgstr "Offline con mod"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 29
+msgid "Online Multiplayer"
+msgstr "Multigiocatore online"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Options"
+msgstr "Opzioni"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Quit"
+msgstr "Esci"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Server Browser"
+msgstr "Elenco server"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Join With Code"
+msgstr "Entra con codice"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 26
+msgid "Start Local Game"
+msgstr "Avvia partita locale"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 18
+msgid "Host Server"
+msgstr "Ospita server"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Setup"
+msgstr "Impostazioni"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Map"
+msgstr "Mappa"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "Game Options"
+msgstr "Opzioni di gioco"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Loading"
+msgstr "Caricamento"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 12
+msgid "Error"
+msgstr "Errore"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 21
+msgid "Copy the Game"
+msgstr "Copia il gioco"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "New Stations"
+msgstr "Nuove stazioni"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 20
+msgid "New Instance"
+msgstr "Nuova istanza"
+
+#. Where: Launcher: title of a screen.
+#. Limit: 23
+msgid "Detailed Rules"
+msgstr "Regole dettagliate"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Play"
+msgstr "Gioca"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Back"
+msgstr "Indietro"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Server Code"
+msgstr "Codice server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Join"
+msgstr "Entra"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Season"
+msgstr "Stagione"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Weather"
+msgstr "Meteo"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Game Type"
+msgstr "Tipo di gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Start Game"
+msgstr "Avvia gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 20
+msgid "Start Server"
+msgstr "Avvia server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Stop Server"
+msgstr "Ferma server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "Factions"
+msgstr "Fazioni"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 36
+msgid "Anyone Can Join Police"
+msgstr "Polizia aperta a tutti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 34
+msgid "Director Mode For All"
+msgstr "Regia per tutti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Invite Only"
+msgstr "Solo su invito"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Max Players"
+msgstr "Giocatori max"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Traffic"
+msgstr "Traffico"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 23
+msgid "Police Traffic"
+msgstr "Traffico polizia"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Name"
+msgstr "Nome"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Server Name"
+msgstr "Nome server"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Port"
+msgstr "Porta"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Listed"
+msgstr "In elenco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Access"
+msgstr "Accesso"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Whitelist"
+msgstr "Lista ammessi"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Bans"
+msgstr "Ban"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 24
+msgid "New Invite Code"
+msgstr "Nuovo codice invito"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Admins"
+msgstr "Admin"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Police"
+msgstr "Polizia"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Directors"
+msgstr "Registi"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Character"
+msgstr "Personaggio"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Phone Control"
+msgstr "Controllo telefono"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Start From"
+msgstr "Inizia da"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "New Game"
+msgstr "Nuova partita"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Continue Save"
+msgstr "Continua partita"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Remove Mod"
+msgstr "Rimuovi mod"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Fresh Account"
+msgstr "Nuovo account"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Check For Updates"
+msgstr "Cerca aggiornamenti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Game"
+msgstr "Gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Mod"
+msgstr "Mod"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 18
+msgid "Choose Game"
+msgstr "Scegli gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 23
+msgid "Use Steam Copy"
+msgstr "Usa copia Steam"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Use Detected Game"
+msgstr "Usa gioco rilevato"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Browse"
+msgstr "Sfoglia"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 13
+msgid "Continue"
+msgstr "Continua"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Ready"
+msgstr "Pronto"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Missing"
+msgstr "Mancante"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Refresh"
+msgstr "Aggiorna"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Remove"
+msgstr "Rimuovi"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Add"
+msgstr "Aggiungi"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Cancel"
+msgstr "Annulla"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Retry"
+msgstr "Riprova"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Make Copy"
+msgstr "Crea copia"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 47
+msgid "Choose Where to Copy the Game"
+msgstr "Scegli dove copiare il gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Game Patch"
+msgstr "Patch del gioco"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 21
+msgid "Install Patch"
+msgstr "Installa patch"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 26
+msgid "Choose Patch ZIP"
+msgstr "Scegli ZIP patch"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 31
+msgid "Open Patch Download"
+msgstr "Apri download patch"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 26
+msgid "Install In Place"
+msgstr "Installa qui"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Admin"
+msgstr "Admin"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 28
+msgid "Take New Stations"
+msgstr "Usa nuove stazioni"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 15
+msgid "Keep Mine"
+msgstr "Tieni le mie"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 29
+msgid "Start New Instance"
+msgstr "Avvia nuova istanza"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "General"
+msgstr "Generale"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Rules"
+msgstr "Regole"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Roles"
+msgstr "Ruoli"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "All"
+msgstr "Tutti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "LAN"
+msgstr "LAN"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 16
+msgid "Favourites"
+msgstr "Preferiti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Recent"
+msgstr "Recenti"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Code"
+msgstr "Codice"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "Players"
+msgstr "Giocatori"
+
+#. Where: Launcher: name of a menu row or a button.
+#. Limit: 12
+msgid "ms"
+msgstr "ms"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "On"
+msgstr "Attivo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Off"
+msgstr "Disattivo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Summer"
+msgstr "Estate"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Winter"
+msgstr "Inverno"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Default"
+msgstr "Predefinito"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Random"
+msgstr "Casuale"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Open"
+msgstr "Aperto"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Invite only"
+msgstr "Solo su invito"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Closed"
+msgstr "Chiuso"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Session"
+msgstr "Sessione"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Persistent"
+msgstr "Persistente"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Purchased"
+msgstr "Acquistato"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Anywhere"
+msgstr "Ovunque"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "In world"
+msgstr "Nel mondo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Appointed"
+msgstr "Nominato"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Local"
+msgstr "Locale"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Shared"
+msgstr "Condiviso"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Global"
+msgstr "Globale"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Proximity"
+msgstr "Vicinanza"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Channels"
+msgstr "Canali"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Keep"
+msgstr "Mantieni"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Everyone"
+msgstr "Tutti"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "No one"
+msgstr "Nessuno"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "None"
+msgstr "Nessuno"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 24
+msgid "Everyone except"
+msgstr "Tutti tranne"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Only"
+msgstr "Solo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Clear day"
+msgstr "Giorno sereno"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Rainy day"
+msgstr "Giorno piovoso"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Clear night"
+msgstr "Notte serena"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 15
+msgid "Snowy day"
+msgstr "Giorno nevoso"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Winter day"
+msgstr "Giorno invernale"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Snowy night"
+msgstr "Notte nevosa"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Roleplay"
+msgstr "Ruolo"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Gangs"
+msgstr "Bande"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 20
+msgid "Free for all"
+msgstr "Tutti contro tutti"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Pistols"
+msgstr "Pistole"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Grenades"
+msgstr "Granate"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Shotguns"
+msgstr "Doppiette"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 24
+msgid "Submachine guns"
+msgstr "Mitragliette"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Rifles"
+msgstr "Fucili"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 21
+msgid "Heavy weapons"
+msgstr "Armi pesanti"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Melee"
+msgstr "Mischia"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Thrown"
+msgstr "Da lancio"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 16
+msgid "Speed Trap"
+msgstr "Autovelox"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 12
+msgid "Payday"
+msgstr "Paga"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 13
+msgid "Escort"
+msgstr "Scorta"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 26
+msgid "Illicit Shipment"
+msgstr "Carico illecito"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Subway Race"
+msgstr "Gara in metro"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 14
+msgid "Hot Car"
+msgstr "Auto rubata"
+
+#. Where: Launcher: value of a menu row.
+#. Limit: 18
+msgid "Multiplayer"
+msgstr "Multigiocatore"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Select"
+msgstr "Seleziona"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Delete"
+msgstr "Elimina"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Space"
+msgstr "Spazio"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 12
+msgid "Done"
+msgstr "Fatto"
+
+#. Where: Launcher: key or button label in the bottom bar.
+#. Limit: 15
+msgid "Favourite"
+msgstr "Preferito"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 31
+msgid "Checking game files"
+msgstr "Verifica file del gioco"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 40
+msgid "Waiting for administrator"
+msgstr "Attesa amministratore"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 20
+msgid "Copying game"
+msgstr "Copia del gioco"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 26
+msgid "Installing patch"
+msgstr "Installazione patch"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 23
+msgid "Installing mod"
+msgstr "Installazione mod"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 19
+msgid "Downloading"
+msgstr "Download"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 28
+msgid "Contacting server"
+msgstr "Contatto server"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 16
+msgid "Signing in"
+msgstr "Accesso in corso"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 24
+msgid "Starting server"
+msgstr "Avvio server"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 20
+msgid "Opening port"
+msgstr "Apertura porta"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 24
+msgid "Finding address"
+msgstr "Ricerca indirizzo"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 21
+msgid "Starting game"
+msgstr "Avvio gioco"
+
+#. Where: Launcher: progress line while it works.
+#. Limit: 18
+msgid "Almost done"
+msgstr "Quasi finito"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Game Not Found"
+msgstr "Gioco non trovato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Not Classic Edition"
+msgstr "Non è Classic Edition"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Copy Failed"
+msgstr "Copia non riuscita"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Game Copy Folder Already Exists"
+msgstr "Cartella copia già esistente"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Patch Download Failed"
+msgstr "Download patch fallito"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Unsupported Patch ZIP"
+msgstr "ZIP patch non valido"
+
+#. Where: Launcher: error title or message.
+#. Limit: 37
+msgid "Could Not Install Patch"
+msgstr "Impossibile installare patch"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Could Not Request Administrator"
+msgstr "Richiesta admin non riuscita"
+
+#. Where: Launcher: error title or message.
+#. Limit: 50
+msgid "Administrator Request Cancelled"
+msgstr "Richiesta admin annullata"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Files Missing"
+msgstr "File mancanti"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Choose A Valid Name"
+msgstr "Scegli un nome valido"
+
+#. Where: Launcher: error title or message.
+#. Limit: 16
+msgid "Name Taken"
+msgstr "Nome già usato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "No Response"
+msgstr "Nessuna risposta"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Server Full"
+msgstr "Server pieno"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Wrong Version"
+msgstr "Versione errata"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Server version"
+msgstr "Versione server"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "client version"
+msgstr "versione client"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Not Invited"
+msgstr "Non invitato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Banned"
+msgstr "Bannato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 13
+msgid "Bad Code"
+msgstr "Codice errato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 15
+msgid "Code Used"
+msgstr "Codice usato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 20
+msgid "Game Running"
+msgstr "Gioco in esecuzione"
+
+#. Where: Launcher: error title or message.
+#. Limit: 23
+msgid "Server Running"
+msgstr "Server in esecuzione"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Port In Use"
+msgstr "Porta in uso"
+
+#. Where: Launcher: error title or message.
+#. Limit: 15
+msgid "Cancelled"
+msgstr "Annullato"
+
+#. Where: Launcher: error title or message.
+#. Limit: 31
+msgid "Copy The Game First"
+msgstr "Prima copia il gioco"
+
+#. Where: Launcher: error title or message.
+#. Limit: 94
+msgid "Steam version detected - needs patch to work (patched \"pc/\" folder)"
+msgstr "Versione Steam: serve patch (cartella \"pc/\" aggiornata)"
+
+#. Where: Launcher: error title or message.
+#. Limit: 34
+msgid "Not Enough Disk Space"
+msgstr "Spazio su disco insufficiente"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Repair"
+msgstr "Ripara"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Confirm"
+msgstr "Conferma"
+
+#. Where: Launcher: error title or message.
+#. Limit: 12
+msgid "Failed"
+msgstr "Fallito"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Stop server"
+msgstr "Ferma server"
+
+#. Where: Launcher: error title or message.
+#. Limit: 21
+msgid "Invalid value"
+msgstr "Valore non valido"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Save failed"
+msgstr "Errore salvataggio"
+
+#. Where: Launcher: error title or message.
+#. Limit: 18
+msgid "Unavailable"
+msgstr "Non disponibile"
+
+#. Where: Launcher: error title or message.
+#. Limit: 32
+msgid "Identity unavailable"
+msgstr "Identità non disponibile"
+
+#. Where: Launcher: error title or message.
+#. Limit: 32
+msgid "Settings unavailable"
+msgstr "Impostazioni non disponibili"
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 63
+msgid "Make a copy to install the Steam patch."
+msgstr "Crea una copia per installare la patch Steam."
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 68
+msgid "Steam Classic needs the multiplayer patch."
+msgstr "Steam Classic richiede la patch multigiocatore."
+
+#. Where: Launcher: notice text on a page.
+#. Limit: 180
+msgid "This release has new Dipton Free and St. Anthony's stations. Take replaces only those two. Your other stations stay as they are."
+msgstr "Questa versione aggiunge le stazioni Dipton Free e St. Anthony's. Accettarle sostituisce solo quelle due. Le altre stazioni restano."
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Economy"
+msgstr "Economia"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 24
+msgid "Death and spawn"
+msgstr "Morte e respawn"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Events"
+msgstr "Eventi"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 21
+msgid "Communication"
+msgstr "Comunicazione"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 13
+msgid "Services"
+msgstr "Servizi"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Server"
+msgstr "Server"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "World"
+msgstr "Mondo"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Owner"
+msgstr "Proprietario"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Jobs"
+msgstr "Lavori"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Travel"
+msgstr "Viaggi"
+
+#. Where: Launcher: group heading in the game options.
+#. Limit: 12
+msgid "Death"
+msgstr "Morte"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Master List"
+msgstr "Elenco principale"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Join Timeout"
+msgstr "Tempo di accesso"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Game Day Length"
+msgstr "Durata giorno di gioco"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Money"
+msgstr "Mantieni denaro"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Cars"
+msgstr "Mantieni auto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Keep Weapons"
+msgstr "Mantieni armi"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 34
+msgid "Weapons Kept On Death"
+msgstr "Armi dopo la morte"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Wipe On Death"
+msgstr "Azzera alla morte"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Wipe On Leave"
+msgstr "Azzera all'uscita"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 16
+msgid "Keep Items"
+msgstr "Mantieni oggetti"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Start Money"
+msgstr "Denaro iniziale"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Spawn Money"
+msgstr "Denaro al respawn"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Chat Burst"
+msgstr "Raffica chat"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Chat Window"
+msgstr "Finestra chat"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Local Chat Range"
+msgstr "Raggio chat locale"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Max Wanted Level"
+msgstr "Livello massimo ricercato"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Wanted Decay"
+msgstr "Calo ricerca"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Arrest Range"
+msgstr "Raggio arresto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Arrest Fine"
+msgstr "Multa arresto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Arrest Reward"
+msgstr "Premio arresto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Jail"
+msgstr "Prigione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Who Can Set Home"
+msgstr "Chi può fissare casa"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Home Cooldown"
+msgstr "Attesa per casa"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Garage Range"
+msgstr "Raggio garage"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Garage Size"
+msgstr "Capienza garage"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 36
+msgid "Game Income Per Minute"
+msgstr "Entrate al minuto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Who Can Buy"
+msgstr "Chi può comprare"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Competition Length"
+msgstr "Durata gara"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Competition Reward"
+msgstr "Premio gara"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Kill Points"
+msgstr "Punti uccisione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Offence Points"
+msgstr "Punti reato"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Same Pair Cooldown"
+msgstr "Attesa stessa coppia"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 28
+msgid "Crimes Per Player"
+msgstr "Reati per giocatore"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 22
+msgid "Spawn Grace"
+msgstr "Protezione respawn"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Invite Time"
+msgstr "Durata invito"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Minutes Per Rank"
+msgstr "Minuti per grado"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Combat Hits"
+msgstr "Colpi in lotta"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Ambient Life"
+msgstr "Vita ambientale"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Ambient Link Range"
+msgstr "Raggio legame ambientale"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Pedestrians"
+msgstr "Pedoni"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Cars"
+msgstr "Auto"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Pause Protection"
+msgstr "Protezione pausa"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 15
+msgid "Max Pause"
+msgstr "Pausa massima"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Pause Cooldown"
+msgstr "Attesa pausa"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Service Points"
+msgstr "Punti servizio"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Owners Expire"
+msgstr "Scadenza proprietari"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Repair Price"
+msgstr "Costo riparazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Clean Price"
+msgstr "Costo pulizia"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Recover Fee"
+msgstr "Costo recupero"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "World Events"
+msgstr "Eventi nel mondo"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 18
+msgid "Event Types"
+msgstr "Tipi di eventi"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Event Interval"
+msgstr "Intervallo eventi"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 20
+msgid "Event Length"
+msgstr "Durata eventi"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Player Markers"
+msgstr "Indicatori giocatori"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Homes"
+msgstr "Case personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 31
+msgid "Personal Apartments"
+msgstr "Appartamenti personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Personal Buildings"
+msgstr "Edifici personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Personal Hotels"
+msgstr "Hotel personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 26
+msgid "Personal Garages"
+msgstr "Garage personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Shops"
+msgstr "Negozi personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Personal Banks"
+msgstr "Banche personali"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Homes"
+msgstr "Case di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Faction Apartments"
+msgstr "Appartamenti di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 28
+msgid "Faction Buildings"
+msgstr "Edifici di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 23
+msgid "Faction Hotels"
+msgstr "Hotel di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 24
+msgid "Faction Garages"
+msgstr "Garage di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Shops"
+msgstr "Negozi di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 21
+msgid "Faction Banks"
+msgstr "Banche di fazione"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Joins"
+msgstr "Accessi"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 15
+msgid "Equipment"
+msgstr "Equipaggiamento"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 29
+msgid "Equipment On Death"
+msgstr "Equipaggiamento alla morte"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Chat"
+msgstr "Chat"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Voice"
+msgstr "Voce"
+
+#. Where: Launcher: name of a game option.
+#. Limit: 12
+msgid "Home"
+msgstr "Casa"
+
+#. Where: Launcher: progress line while game files convert.
+#. Limit: 60
+msgid "Converting game files (takes 5-10 mins)"
+msgstr "Conversione file di gioco (5-10 min)"
+
+#. Where: Launcher: Options row; turns on English for the mod's own words.
+#. Limit: 40
+msgid "Always use English mod text"
+msgstr "Usa sempre il testo inglese del mod"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 62
+msgid "go off duty to change your look"
+msgstr "Termina il servizio per cambiare aspetto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 110
+msgid "appearance refused: model outside safe player catalogue"
+msgstr "aspetto rifiutato: modello fuori dal catalogo sicuro dei giocatori"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Journey complete"
+msgstr "Viaggio completato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Stop served"
+msgstr "Fermata servita"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Seized"
+msgstr "Sequestrato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Delivered"
+msgstr "Consegnato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nobody"
+msgstr "Nessuno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Joined"
+msgstr "Entrato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Insufficient funds"
+msgstr "Fondi insufficienti"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wages"
+msgstr "Salario"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wages paid"
+msgstr "Salario pagato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Leader elected"
+msgstr "Capo eletto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Promoted"
+msgstr "Promosso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "In garage now"
+msgstr "Ora in garage"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 62
+msgid "No other online faction members"
+msgstr "Nessun altro membro della fazione online"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 56
+msgid "police: Assignment cancelled"
+msgstr "polizia: Incarico annullato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "police: Everyone aboard"
+msgstr "polizia: Tutti a bordo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "police: Patrol paid"
+msgstr "polizia: Pattuglia pagata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "police: Suspect delivered"
+msgstr "polizia: Sospetto consegnato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Access changed"
+msgstr "Accesso modificato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No options available"
+msgstr "Nessuna opzione disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 44
+msgid "Drive a car to sell it"
+msgstr "Guida un'auto per venderla"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 52
+msgid "No eligible faction buyers"
+msgstr "Nessun acquirente di fazione idoneo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Protection agreed"
+msgstr "Protezione concordata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Protection weakened"
+msgstr "Protezione indebolita"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 54
+msgid "Medical attention requested"
+msgstr "Assistenza medica richiesta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Revived"
+msgstr "Rianimato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nothing"
+msgstr "Nulla"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Locked"
+msgstr "Bloccato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: Destination changed"
+msgstr "taxi: Destinazione cambiata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: No driver available"
+msgstr "taxi: Nessun autista"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "taxi: Destination reached"
+msgstr "taxi: Destinazione raggiunta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "End current shift"
+msgstr "Termina turno attuale"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Report for work"
+msgstr "Presentati al lavoro"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No work available"
+msgstr "Nessun lavoro disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Meeting arranged"
+msgstr "Incontro fissato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Job failed"
+msgstr "Lavoro fallito"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Job done"
+msgstr "Lavoro completato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Get to the bank"
+msgstr "Vai in banca"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Round done"
+msgstr "Turno concluso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Shift started"
+msgstr "Turno iniziato"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Game Menu"
+msgstr "Menu di gioco"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Inventory"
+msgstr "Inventario"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Player"
+msgstr "Giocatore"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Car"
+msgstr "Auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Property"
+msgstr "Proprietà"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Faction"
+msgstr "Fazione"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Online"
+msgstr "Online"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Director"
+msgstr "Regista"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Tools"
+msgstr "Strumenti"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Walk"
+msgstr "Cammina"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Outfit"
+msgstr "Abito"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Camera"
+msgstr "Telecamera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Weapons"
+msgstr "Armi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 4
+msgid "NPCs"
+msgstr "NPCs"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Takes"
+msgstr "Riprese"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Server owner"
+msgstr "Gestore server"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "City editor"
+msgstr "Editor città"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Notes"
+msgstr "Note"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Console"
+msgstr "Console"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Work"
+msgstr "Lavoro"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Taxi"
+msgstr "Taxi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Shop"
+msgstr "Negozio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 6
+msgid "Garage"
+msgstr "Garage"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Care"
+msgstr "Cura auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 7
+msgid "Buy"
+msgstr "Compra"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Offline mod"
+msgstr "Mod offline"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Free roam"
+msgstr "Giro libero"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Clear"
+msgstr "Cancella"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Spawn"
+msgstr "Genera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Follow"
+msgstr "Segui"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Stop"
+msgstr "Ferma"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Move"
+msgstr "Sposta"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Set name"
+msgstr "Imposta nome"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "First person"
+msgstr "Prima persona"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Free cam"
+msgstr "Camera libera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Stand up"
+msgstr "Alzati"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Random outfit"
+msgstr "Abito casuale"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Service"
+msgstr "Servizio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 8
+msgid "Clean"
+msgstr "Pulisci"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Paint"
+msgstr "Vernicia"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Give money"
+msgstr "Dai denaro"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Drop weapon"
+msgstr "Lascia arma"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Drop money"
+msgstr "Lascia denaro"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Call taxi"
+msgstr "Chiama taxi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Destination"
+msgstr "Destinazione"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 5
+msgid "Go"
+msgstr "Vai"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 6
+msgid "List"
+msgstr "Elenco"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Store car"
+msgstr "Deposita auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Recover car"
+msgstr "Recupera auto"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Send"
+msgstr "Invia"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Free camera"
+msgstr "Camera libera"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Back to player"
+msgstr "Torna al giocatore"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Save"
+msgstr "Salva"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Load"
+msgstr "Carica"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Connect"
+msgstr "Connetti"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Disconnect"
+msgstr "Disconnetti"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 23
+msgid "Hide my name"
+msgstr "Nascondi mio nome"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 23
+msgid "Hide player names"
+msgstr "Nascondi nomi"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Voice on"
+msgstr "Attiva voce"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Voice off"
+msgstr "Disattiva voce"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "Mute"
+msgstr "Disattiva audio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 14
+msgid "Unmute"
+msgstr "Attiva audio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 19
+msgid "Join Police"
+msgstr "Entra in polizia"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Start duty"
+msgstr "Inizia servizio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "End duty"
+msgstr "Termina servizio"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 17
+msgid "Start shift"
+msgstr "Inizia turno"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 15
+msgid "End shift"
+msgstr "Termina turno"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 16
+msgid "Go to player"
+msgstr "Vai al giocatore"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 18
+msgid "Cancel job"
+msgstr "Annulla lavoro"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 21
+msgid "Territory map"
+msgstr "Mappa territori"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Ledger"
+msgstr "Registro"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 20
+msgid "Vote for leader"
+msgstr "Vota il capo"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Leave"
+msgstr "Esci"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 10
+msgid "Enable"
+msgstr "Abilita"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 12
+msgid "Disable"
+msgstr "Disabilita"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 11
+msgid "Apply"
+msgstr "Applica"
+
+#. Where: Panel: heading, page, or control label.
+#. Limit: 9
+msgid "Run"
+msgstr "Esegui"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Actions"
+msgstr "Azioni"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Get off bus"
+msgstr "Scendi"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Change seat"
+msgstr "Cambia posto"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Board bus"
+msgstr "Sali"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Pick up"
+msgstr "Raccogli"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Revive"
+msgstr "Rianima"
+
+#. Where: In-game D-pad selector or prompt on screen.
+#. Limit: 24
+msgid "Uncuff"
+msgstr "Togli manette"
+
+#. Where: Launcher: confirm page title after Find Game; downloads the language game files.
+#. Limit: 40
+msgid "Add Language Files"
+msgstr "Aggiungi file lingua"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear aim hint"
+msgstr "Togli aiuto mira"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Now: %s%s"
+msgstr "Ora: %s%s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Sky: %s"
+msgstr "Cielo: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Actor"
+msgstr "Attore"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Look"
+msgstr "Guarda"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Vito"
+msgstr "Vito"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Follow (run)"
+msgstr "Segui (corsa)"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bodyguard"
+msgstr "Guardia del corpo"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Despawn"
+msgstr "Rimuovi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Despawn all"
+msgstr "Rimuovi tutto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Get in my car"
+msgstr "Sali in macchina"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Get out"
+msgstr "Scendi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Item"
+msgstr "Oggetto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Give weapon"
+msgstr "Dai arma"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "More"
+msgstr "Altro"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place prop"
+msgstr "Posiziona oggetto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Guard"
+msgstr "Sorveglia"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Animate"
+msgstr "Anima"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set walk"
+msgstr "Imposta camminata"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Default only"
+msgstr "Solo predefinito"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Nickname"
+msgstr "Soprannome"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "FPS gun model"
+msgstr "Modello arma FPS"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Hat"
+msgstr "Cappello"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar on"
+msgstr "Radar acceso"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar off"
+msgstr "Radar spento"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Wear"
+msgstr "Indossa"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Sell ($50)"
+msgstr "Vendi ($50)"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "$%lld   Wanted %d"
+msgstr "$%lld   Ricercato %d"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Amount   $%d"
+msgstr "Importo   $%d"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Use"
+msgstr "Usa"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Subway"
+msgstr "Metro"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Cancel trip"
+msgstr "Annulla corsa"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Coordinates"
+msgstr "Coordinate"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set"
+msgstr "Imposta"
+
+#. Where: Panel: text on a page.
+#. Limit: 54
+msgid "Not allowed on this server."
+msgstr "Non consentito su questo server."
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Exit markers"
+msgstr "Indicatori uscita"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Property: %s"
+msgstr "Proprietà: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set here"
+msgstr "Imposta qui"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Needs a server."
+msgstr "Serve un server."
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Remove my cars"
+msgstr "Rimuovi le mie auto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Take out"
+msgstr "Tira fuori"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Wanted players"
+msgstr "Giocatori ricercati"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Arrest"
+msgstr "Arresta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Keys"
+msgstr "Chiavi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bookmarks"
+msgstr "Segnalibri"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Take"
+msgstr "Prendi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "NPC"
+msgstr "NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Record me"
+msgstr "Registrami"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Record NPC"
+msgstr "Registra NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Play on NPC"
+msgstr "Riproduci su NPC"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Scenes"
+msgstr "Scene"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "State: %s %s"
+msgstr "Stato: %s %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Deafen"
+msgstr "Disattiva audio"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Undeafen"
+msgstr "Riattiva audio"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Microphone"
+msgstr "Microfono"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Screenshot"
+msgstr "Screenshot"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Phone"
+msgstr "Telefono"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Off: %s"
+msgstr "Spento: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "PIN %s"
+msgstr "PIN %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "No Wi-Fi address"
+msgstr "Nessun indirizzo Wi-Fi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Invulnerable"
+msgstr "Invulnerabile"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Money"
+msgstr "Soldi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Teleport"
+msgstr "Teletrasporto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kill me"
+msgstr "Uccidimi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear wanted"
+msgstr "Togli ricercato"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Go to"
+msgstr "Vai a"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Bring"
+msgstr "Porta qui"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kill"
+msgstr "Uccidi"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Kick"
+msgstr "Espelli"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Taken"
+msgstr "Occupato"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Accept"
+msgstr "Accetta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Dispatcher"
+msgstr "Centralino"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Faction: %s"
+msgstr "Fazione: %s"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Warrant"
+msgstr "Mandato"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Reason"
+msgstr "Motivo"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Issue"
+msgstr "Emetti"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Withdraw"
+msgstr "Preleva"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "New property"
+msgstr "Nuova proprietà"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Move to player"
+msgstr "Sposta al giocatore"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Move to camera"
+msgstr "Sposta alla telecamera"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Interior"
+msgstr "Interno"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Parent"
+msgstr "Padre"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set entrance"
+msgstr "Imposta ingresso"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set arrival"
+msgstr "Imposta arrivo"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Remove arrival"
+msgstr "Rimuovi arrivo"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Set exit"
+msgstr "Imposta uscita"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Interior weather"
+msgstr "Meteo interno"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Doors"
+msgstr "Porte"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Door"
+msgstr "Porta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Enable door"
+msgstr "Attiva porta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Disable door"
+msgstr "Disattiva porta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Assign door"
+msgstr "Assegna porta"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Clear assigned doors"
+msgstr "Cancella porte assegnate"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place inside door"
+msgstr "Posiziona porta interna"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place outside door"
+msgstr "Posiziona porta esterna"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Link doors"
+msgstr "Collega porte"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Teleports"
+msgstr "Teletrasporti"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Place teleport point"
+msgstr "Posiziona punto teletrasporto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Link teleport"
+msgstr "Collega teletrasporto"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Markers"
+msgstr "Indicatori"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Discard and Refresh"
+msgstr "Scarta e aggiorna"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Visit interior"
+msgstr "Visita interno"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Leave interior"
+msgstr "Esci dall'interno"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Reload"
+msgstr "Ricarica"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Local changes"
+msgstr "Modifiche locali"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Saved"
+msgstr "Salvato"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Create invitation"
+msgstr "Crea invito"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Revoke invitation"
+msgstr "Revoca invito"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Leather jacket"
+msgstr "Giacca di pelle"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Shirt"
+msgstr "Camicia"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Casual suit"
+msgstr "Abito casual"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 40
+msgid "Tailored suit"
+msgstr "Abito su misura"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 48
+msgid "Casual suit and raincoat"
+msgstr "Abito casual e impermeabile"
+
+#. Where: Panel: Outfit page, an outfit from a game clothes shop.
+#. Limit: 52
+msgid "Tailored suit and overcoat"
+msgstr "Abito su misura e cappotto"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Already in game"
+msgstr "Già in gioco"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Create squad"
+msgstr "Crea squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Extraction"
+msgstr "Estrazione"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Join squad"
+msgstr "Unisciti alla squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Name invalid"
+msgstr "Nome non valido"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "No response"
+msgstr "Nessuna risposta"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "No such squad"
+msgstr "Squadra inesistente"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not enough money"
+msgstr "Soldi insufficienti"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Prefer"
+msgstr "Preferisci"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Respawn point bought"
+msgstr "Punto di rinascita acquistato"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad"
+msgstr "Squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad closed"
+msgstr "Squadra chiusa"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad code"
+msgstr "Codice squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad full"
+msgstr "Squadra al completo"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Squad name"
+msgstr "Nome squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Team up"
+msgstr "Fai squadra"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Voice activation"
+msgstr "Attivazione vocale"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Solo"
+msgstr "Da solo"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Not ready"
+msgstr "Non pronto"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Leave squad"
+msgstr "Lascia squadra"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 100
+msgid "Add Radio Free Dipton and St Anthonys (5 stations)"
+msgstr "Aggiungi Radio Free Dipton e St Anthonys (5 stazioni)"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 64
+msgid "Original radio only (3 stations)"
+msgstr "Solo radio originale (3 stazioni)"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Join in game"
+msgstr "Unione in gioco"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "In game"
+msgstr "In gioco"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 40
+msgid "Waiting"
+msgstr "In attesa"
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 182
+msgid "This release has new Dipton Free and St. Anthony's stations. Take replaces only those two. "
+msgstr "Questa versione ha nuove stazioni Dipton Free e St. Anthony's. Accettare sostituisce solo queste due. "
+
+#. Where: Launcher: text on a menu page.
+#. Limit: 74
+msgid "Your other stations stay as they are."
+msgstr "Le altre stazioni restano invariate."
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Revive (hold)"
+msgstr "Rianima (tieni premuto)"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Private"
+msgstr "Privato"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Radio"
+msgstr "Radio"
+
+#. Where: Panel: a chat or voice channel.
+#. Limit: 40
+msgid "Nearby"
+msgstr "Vicino"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Empire Bay Transit"
+msgstr "Trasporti di Empire Bay"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Bus shift started"
+msgstr "Turno autobus iniziato"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Smuggling run"
+msgstr "Contrabbando"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Invite"
+msgstr "Invita"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Pay wages"
+msgstr "Paga stipendi"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Decline"
+msgstr "Rifiuta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Factions disabled"
+msgstr "Fazioni disattivate"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Join a faction"
+msgstr "Unisciti a una fazione"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 42
+msgid "Faction has no leader"
+msgstr "La fazione non ha un capo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Vote recorded"
+msgstr "Voto registrato"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Search"
+msgstr "Perquisisci"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Respawn point"
+msgstr "Punto di rinascita"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Revive teammate"
+msgstr "Rianima compagno"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept join request"
+msgstr "Accetta richiesta"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept squad invite"
+msgstr "Accetta invito"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 42
+msgid "Invite nearby players"
+msgstr "Invita giocatori vicini"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 56
+msgid "Request to join nearby squad"
+msgstr "Chiedi di unirti alla squadra"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Fight solo"
+msgstr "Combatti da solo"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Become enemy"
+msgstr "Diventa nemico"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "End job"
+msgstr "Termina lavoro"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Request work"
+msgstr "Chiedi lavoro"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Work dispatcher"
+msgstr "Ufficio lavoro"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Empty"
+msgstr "Vuoto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 44
+msgid "Go to the marked place"
+msgstr "Vai al luogo segnato"
+
+#. Where: Server: a server line in chat.
+#. Limit: 40
+msgid "%s escaped"
+msgstr "%s sono fuggiti"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ranks"
+msgstr "Gradi"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Buy car"
+msgstr "Compra auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot drop now"
+msgstr "Impossibile lasciare ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Already collected"
+msgstr "Già raccolto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Too far away"
+msgstr "Troppo lontano"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot carry more"
+msgstr "Non puoi portare altro"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Already carrying it"
+msgstr "Lo porti già"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid amount"
+msgstr "Importo non valido"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No weapon held"
+msgstr "Nessuna arma in mano"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Sold"
+msgstr "Venduto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Personal Defence"
+msgstr "Difesa personale"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enforcer"
+msgstr "Esattore"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Hitman"
+msgstr "Sicario"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Police desk"
+msgstr "Banco della polizia"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Clean car"
+msgstr "Lava auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Recover distant car"
+msgstr "Recupera auto lontana"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Patrol assignment"
+msgstr "Incarico di pattuglia"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cancel assignment"
+msgstr "Annulla incarico"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Female outfits"
+msgstr "Abiti da donna"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Male outfits"
+msgstr "Abiti da uomo"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Previous"
+msgstr "Precedente"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Next"
+msgstr "Successivo"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Joe"
+msgstr "Joe"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Henry"
+msgstr "Henry"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Donate to church"
+msgstr "Dona alla chiesa"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Pray"
+msgstr "Prega"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Shutters"
+msgstr "Serrande"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Race"
+msgstr "Etnia"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Clothes"
+msgstr "Vestiti"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Choose a member"
+msgstr "Scegli un membro"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Server owner only"
+msgstr "Solo il proprietario del server"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid request"
+msgstr "Richiesta non valida"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Reload required"
+msgstr "Ricaricamento necessario"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid weather"
+msgstr "Meteo non valido"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not found"
+msgstr "Non trovato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid player"
+msgstr "Giocatore non valido"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Restrain"
+msgstr "Immobilizza"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cuff"
+msgstr "Ammanetta"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Walk with me"
+msgstr "Vieni con me"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Stop here"
+msgstr "Fermati qui"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Put in the car"
+msgstr "Metti in auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Take out of the car"
+msgstr "Fai scendere dall'auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Release"
+msgstr "Rilascia"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Interrogate"
+msgstr "Interroga"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 48
+msgid "chat: an admin muted you"
+msgstr "chat: un admin ti ha silenziato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "chat: Wait"
+msgstr "chat: Aspetta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "chat: Unavailable"
+msgstr "chat: Non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Go off duty first"
+msgstr "Prima stacca dal servizio"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid name"
+msgstr "Nome non valido"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Name taken"
+msgstr "Nome già usato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Name changed"
+msgstr "Nome cambiato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Home disabled"
+msgstr "Casa disattivata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 60
+msgid "You already have a spawned car"
+msgstr "Hai già un'auto fuori"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Garage car"
+msgstr "Auto del garage"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid payment"
+msgstr "Pagamento non valido"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "You are not cuffed"
+msgstr "Non sei ammanettato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Held by admin"
+msgstr "Trattenuto da un admin"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not yet"
+msgstr "Non ancora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Player not cuffed"
+msgstr "Giocatore non ammanettato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot uncuff now"
+msgstr "Impossibile liberare ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol ended"
+msgstr "Pattuglia finita"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Suspect out of reach"
+msgstr "Sospetto fuori portata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Suspect secured"
+msgstr "Sospetto in custodia"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid action"
+msgstr "Azione non valida"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol active"
+msgstr "Pattuglia attiva"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Patrol started"
+msgstr "Pattuglia iniziata"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Physical garage"
+msgstr "Garage reale"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Personal garage"
+msgstr "Garage personale"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Spawn squad"
+msgstr "Schiera squadra"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Upgrade engine"
+msgstr "Potenzia motore"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Sell car"
+msgstr "Vendi auto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Exit"
+msgstr "Esci"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter room"
+msgstr "Entra nella stanza"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Deposit"
+msgstr "Deposita"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Fund treasury"
+msgstr "Finanzia la cassa"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter"
+msgstr "Entra"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Treasury bid"
+msgstr "Offerta dalla cassa"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter building"
+msgstr "Entra nell'edificio"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Hire room"
+msgstr "Affitta stanza"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Rooms"
+msgstr "Stanze"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Set spawn point"
+msgstr "Imposta punto di partenza"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Store"
+msgstr "Deposita"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Guests"
+msgstr "Ospiti"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Discounts"
+msgstr "Sconti"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Discount users"
+msgstr "Utenti con sconto"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Offer property"
+msgstr "Offri proprietà"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Withdrawal fee"
+msgstr "Commissione di prelievo"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Barber"
+msgstr "Barbiere"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Wardrobe"
+msgstr "Guardaroba"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Buyer"
+msgstr "Acquirente"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Price"
+msgstr "Prezzo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Leave the car first"
+msgstr "Prima scendi dall'auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Property closed"
+msgstr "Proprietà chiusa"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No access"
+msgstr "Nessun accesso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid city data"
+msgstr "Dati città non validi"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Refresh city data"
+msgstr "Aggiorna dati città"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 60
+msgid "Applied; host file not written"
+msgstr "Applicato; file host non scritto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Applied"
+msgstr "Applicato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Too much city data"
+msgstr "Troppi dati città"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid door"
+msgstr "Porta non valida"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No door access"
+msgstr "Nessun accesso alla porta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Door unavailable"
+msgstr "Porta non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Door updated"
+msgstr "Porta aggiornata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot travel now"
+msgstr "Impossibile viaggiare ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 50
+msgid "Account already connected"
+msgstr "Account già connesso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot rest here"
+msgstr "Non puoi riposare qui"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Health already full"
+msgstr "Salute già piena"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Put weapon away"
+msgstr "Metti via l'arma"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Resting"
+msgstr "Riposo"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wardrobe unavailable"
+msgstr "Guardaroba non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No building entrance"
+msgstr "Nessun ingresso all'edificio"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Garage unavailable"
+msgstr "Garage non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car unavailable"
+msgstr "Auto non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Not your property"
+msgstr "Non è tua proprietà"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot set spawn now"
+msgstr "Impossibile impostare ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Spawn point set"
+msgstr "Punto di partenza impostato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 42
+msgid "Cannot store car here"
+msgstr "Non puoi riporre l'auto qui"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Drive your own car"
+msgstr "Guida la tua auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car has passengers"
+msgstr "L'auto ha passeggeri"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car in use"
+msgstr "Auto in uso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Account unavailable"
+msgstr "Account non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Choice expired"
+msgstr "Scelta scaduta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot do that now"
+msgstr "Non puoi farlo ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Buying disabled"
+msgstr "Acquisti disattivati"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot hire here"
+msgstr "Non puoi affittare qui"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Room hired"
+msgstr "Stanza affittata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Unknown faction"
+msgstr "Fazione sconosciuta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Cannot sell car now"
+msgstr "Impossibile vendere ora"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Out of reach"
+msgstr "Fuori portata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "Not your faction garage"
+msgstr "Non è il garage della tua fazione"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Drive the car"
+msgstr "Guida l'auto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Gangs only"
+msgstr "Solo bande"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "No eligible garage"
+msgstr "Nessun garage adatto"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Wallet full"
+msgstr "Portafoglio pieno"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Car sold"
+msgstr "Auto venduta"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 50
+msgid "Request medical attention"
+msgstr "Chiedi assistenza medica"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Respawn"
+msgstr "Rinasci"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ride bus"
+msgstr "Sali sull'autobus"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Invite to faction"
+msgstr "Invita nella fazione"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept invite"
+msgstr "Accetta invito"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Refuse invite"
+msgstr "Rifiuta invito"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Ban"
+msgstr "Banna"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Medical attention"
+msgstr "Assistenza medica"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Leave Police"
+msgstr "Lascia la polizia"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Meeting Room"
+msgstr "Sala riunioni"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cells"
+msgstr "Celle"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Interrogation Room"
+msgstr "Sala interrogatori"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Prison"
+msgstr "Prigione"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Enter police station"
+msgstr "Entra in centrale"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 54
+msgid "Send cuffed players to jail"
+msgstr "Manda in prigione gli ammanettati"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 52
+msgid "Interrogate cuffed players"
+msgstr "Interroga gli ammanettati"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cell"
+msgstr "Cellula"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Accept ride"
+msgstr "Accetta corsa"
+
+#. Where: Game: the title of a server menu.
+#. Limit: 40
+msgid "Taxi destination"
+msgstr "Destinazione taxi"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Busy"
+msgstr "Occupato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Taxi unavailable"
+msgstr "Taxi non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride pending"
+msgstr "Corsa in attesa"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "On duty"
+msgstr "In servizio"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invalid destination"
+msgstr "Destinazione non valida"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride unavailable"
+msgstr "Corsa non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 46
+msgid "Destination unavailable"
+msgstr "Destinazione non disponibile"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride requested"
+msgstr "Corsa richiesta"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Ride ending"
+msgstr "Corsa in chiusura"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Destination set"
+msgstr "Destinazione impostata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Fare diverted"
+msgstr "Corsa deviata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "NPC fare paid"
+msgstr "Corsa NPC pagata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Fare cancelled"
+msgstr "Corsa annullata"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Empire Bay Cab Co."
+msgstr "Empire Bay Cab Co."
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 46
+msgid "Empire Bay Milk Company"
+msgstr "Latteria di Empire Bay"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Arrange meeting"
+msgstr "Organizza incontro"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Milk round"
+msgstr "Giro del latte"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Cigarette"
+msgstr "Sigaretta"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Beer"
+msgstr "Birra"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Whiskey"
+msgstr "Whisky"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Coffee"
+msgstr "Caffè"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Tea"
+msgstr "Tè"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Newspaper"
+msgstr "Giornale"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Scratchcard"
+msgstr "Gratta e vinci"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Bandage"
+msgstr "Benda"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Pack of cigarettes"
+msgstr "Pacchetto di sigarette"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Molotov cocktails"
+msgstr "Molotov"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "M1 Garand"
+msgstr "M1 Garand"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "MP40"
+msgstr "MP40"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Kar98k"
+msgstr "Kar98k"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Colt 1911"
+msgstr "Colt 1911"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Revolver"
+msgstr "Revolver"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Magnum"
+msgstr "Magnum"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shotgun"
+msgstr "Fucile a pompa"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Thompson"
+msgstr "Thompson"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Pistol ammo"
+msgstr "Munizioni per pistola"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Thompson ammo"
+msgstr "Munizioni per Thompson"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Suit"
+msgstr "Completo"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shubert Frigate"
+msgstr "Shubert Frigate"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith 200"
+msgstr "Smith 200"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Ascot Bailey"
+msgstr "Ascot Bailey"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Berkley Kingfisher"
+msgstr "Berkley Kingfisher"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Houston Wasp"
+msgstr "Houston Wasp"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Quicksilver Windsor"
+msgstr "Quicksilver Windsor"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith Stingray"
+msgstr "Smith Stingray"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Smith Wagon"
+msgstr "Smith Wagon"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Potomac Indian"
+msgstr "Potomac Indian"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Shubert Beverly"
+msgstr "Shubert Beverly"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Walker Rocket"
+msgstr "Walker Rocket"
+
+#. Where: Game: the name of an item.
+#. Limit: 40
+msgid "Casual clothes"
+msgstr "Abiti casual"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Squad invite"
+msgstr "Invito in squadra"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Invite sent"
+msgstr "Invito inviato"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Nobody near"
+msgstr "Nessuno vicino"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Join request"
+msgstr "Richiesta di ingresso"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Request sent"
+msgstr "Richiesta inviata"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Escape"
+msgstr "Fuga"
+
+#. Where: Launcher: a game type.
+#. Limit: 40
+msgid "Gang War"
+msgstr "Guerra tra bande"
+
+#. Where: Launcher: a game type.
+#. Limit: 40
+msgid "Cops vs Robbers"
+msgstr "Guardie e ladri"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Factions In Play"
+msgstr "Fazioni in gioco"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Respawn Point Price"
+msgstr "Prezzo punto di rinascita"
+
+#. Where: Launcher: a server option.
+#. Limit: 42
+msgid "Revive Teammate Price"
+msgstr "Prezzo rianimazione"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Work Pay"
+msgstr "Paga del lavoro"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Escape Time"
+msgstr "Tempo di fuga"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Solo Prison Time"
+msgstr "Tempo in prigione da solo"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Loot Refill Time"
+msgstr "Tempo di ricarica bottino"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Guard Return Time"
+msgstr "Tempo di ritorno guardie"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Enemy Rounds"
+msgstr "Colpi del nemico"
+
+#. Where: Server: message to the player in chat.
+#. Limit: 40
+msgid "Respawn available"
+msgstr "Puoi rinascere"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Start solo"
+msgstr "Inizia da solo"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Prison Wait Time"
+msgstr "Attesa in prigione"
+
+#. Where: Server: a notice at the prison exit.
+#. Limit: 40
+msgid "Wait %s secs..."
+msgstr "Aspetta %s secondi..."
+
+#. Where: Server: a banner and a server line in chat.
+#. Limit: 40
+msgid "Escaping in %s secs"
+msgstr "Fuga tra %s secondi"
+
+#. Where: Game: a line in a server menu.
+#. Limit: 40
+msgid "Squads still alive: %s"
+msgstr "Squadre in vita: %s"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Cash"
+msgstr "Contanti"
+
+#. Where: Game: a choice in a server menu.
+#. Limit: 40
+msgid "Stash"
+msgstr "Scorta"
+
+#. Where: Launcher: a server option.
+#. Limit: 40
+msgid "Convoys"
+msgstr "Convogli"
+
+#. Where: Panel: text on a page.
+#. Limit: 40
+msgid "Radar"
+msgstr "Radar"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Third person"
+msgstr "Terza persona"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Toggle freecam"
+msgstr "Camera libera"
+
+#. Where: Game: text over the game.
+#. Limit: 40
+msgid "Light"
+msgstr "Accendi"
